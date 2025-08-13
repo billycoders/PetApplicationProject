@@ -1,0 +1,11 @@
+C:\Users\Penns\source\repos\PizzaBuilder\PizzaBuilder\bin\Debug\PizzaBuilder.exe.config
+C:\Users\Penns\source\repos\PizzaBuilder\PizzaBuilder\bin\Debug\PizzaBuilder.exe
+C:\Users\Penns\source\repos\PizzaBuilder\PizzaBuilder\bin\Debug\PizzaBuilder.pdb
+C:\Users\Penns\source\repos\PizzaBuilder\PizzaBuilder\obj\Debug\PizzaBuilder.csproj.AssemblyReference.cache
+C:\Users\Penns\source\repos\PizzaBuilder\PizzaBuilder\obj\Debug\PizzaBuilder.Properties.Resources.resources
+C:\Users\Penns\source\repos\PizzaBuilder\PizzaBuilder\obj\Debug\PizzaBuilder.csproj.GenerateResource.cache
+C:\Users\Penns\source\repos\PizzaBuilder\PizzaBuilder\obj\Debug\PizzaBuilder.csproj.CoreCompileInputs.cache
+C:\Users\Penns\source\repos\PizzaBuilder\PizzaBuilder\obj\Debug\PizzaBuilder.exe
+C:\Users\Penns\source\repos\PizzaBuilder\PizzaBuilder\obj\Debug\PizzaBuilder.pdb
+C:\Users\Penns\source\repos\PizzaBuilder\PizzaBuilder\obj\Debug\PizzaBuilder.PizzaBuilder.resources
+C:\Users\Penns\source\repos\PizzaBuilder\PizzaBuilder\obj\Debug\PizzaBuilder.Form2.resources
